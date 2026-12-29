@@ -1,0 +1,37 @@
+{
+  "katalog": {
+    "Pengantar Algoritma": [
+      "Cormen",
+      2009,
+      3,
+      "Informatika"
+    ],
+    "Struktur Data Python": [
+      "Budi Santoso",
+      2021,
+      2,
+      "Informatika"
+    ],
+    "Basis Data Relasional": [
+      "Ramez Elmasri",
+      2016,
+      1,
+      "Basis Data"
+    ],
+    "Sejarah Nusantara": [
+      "Sartono Kartodirdjo",
+      1992,
+      5,
+      "Sejarah"
+    ],
+    "Pemrograman Web Modern": [
+      "Rina Wijaya",
+      2023,
+      0,
+      "Web"
+    ]
+  },
+  "pinjaman": {
+    "Pengantar Algoritma": 1
+  }
+}
